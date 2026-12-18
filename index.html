@@ -1,0 +1,1025 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>观易 · 易经学习书院</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#263d35;font:16px/1.85 'Microsoft YaHei',sans-serif}aside{position:fixed;width:265px;height:100vh;background:#203c33;color:#e8e6d9;padding:30px 20px;overflow:auto}aside h1{font:36px Georgia;margin:0}small{opacity:.75}nav button{display:block;width:100%;text-align:left;background:none;color:inherit;border:0;padding:15px 12px;margin:6px 0;border-radius:8px;font-size:15px;cursor:pointer}nav button.active{background:#476457}main{margin-left:265px;padding:40px max(30px,calc((100vw - 1120px)/2));padding-right:40px;max-width:1250px}h1,h2,h3{font-family:Georgia,'Songti SC',SimSun,serif}h1{font-size:36px;line-height:1.4}h2{font-size:23px;margin-top:0}section{background:#fffdf7;border:1px solid #e4dfd1;border-radius:12px;padding:25px;margin:22px 0}a{color:#426d58}button{cursor:pointer;font:inherit} .pill{color:#8c713e;font-size:13px;letter-spacing:2px}.quote{background:#eeeade;border-left:4px solid #a68c57;padding:18px;margin:15px 0}.quote b{font-size:21px}.py{font-size:13px;color:#777}textarea{width:100%;min-height:240px;background:#faf8f1;border:1px solid #d9d4c6;border-radius:8px;padding:15px;font:inherit;color:inherit} .opt{display:block;border:1px solid #deded1;background:white;border-radius:6px;padding:8px 14px;margin:7px 0;width:100%;text-align:left}.correct{background:#e0eee1}.wrong{background:#f7e3dc}.bar{height:6px;background:#597065;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#d8ba78}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px}.tile{text-align:center;background:#f1eee4;border-radius:8px;padding:14px}.glyph{font-size:44px;line-height:1.2}.next{background:#284b3e;color:white;border:0;border-radius:7px;padding:10px 20px}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #e3ded1;text-align:left}svg{max-width:100%;height:auto} @media(max-width:700px){aside{position:relative;width:100%;height:auto;padding:18px}nav{display:flex;overflow:auto}nav button{min-width:130px}main{margin:0;padding:18px}h1{font-size:28px}}section p{margin:14px 0} section h2{border-bottom:1px solid #e4dfd1;padding-bottom:10px} select{padding:8px;background:#fffdf7;border:1px solid #b8b7a9;border-radius:5px;font:inherit} .tile{margin:4px 0} main{max-width:1400px} body{font-family:system-ui,"PingFang SC",sans-serif;background:#f7f6f0}
+aside{top:0;left:0;z-index:2;width:256px;padding:32px 24px;height:100dvh}
+a{text-decoration:none}
+aside a{display:block;color:inherit;font-size:15px;padding:9px 13px;border-radius:7px;margin:3px 0}
+aside a span{color:#d8bc83;margin-right:18px;font:14px Georgia}
+aside a:hover,aside a.active{background:#39594d}
+aside h4{font-size:13px;color:#d8bc83;margin:20px 13px 6px;letter-spacing:3px}
+aside p{font-size:13px;margin:25px 0 8px}
+#progress,.card span{float:right}
+.bar{margin-bottom:22px;height:4px}
+.brand{font: bold 31px "Songti SC",serif;letter-spacing:5px;padding:0}
+.brand i{display:inline-block;background:#ac503c;color:white;font:normal 22px Georgia;padding:3px 6px;border-radius:5px;letter-spacing:0;vertical-align:4px}
+main{margin-left:256px;max-width:none;padding:40px max(4vw,(100vw - 1296px)/2);overflow-wrap:anywhere}
+header{background:#eae9dc;border-radius:16px;isolation:isolate;position:relative;overflow:hidden;padding:38px 5% 44px}
+header svg{position:absolute;bottom:0;right:0;width:74%;z-index:-1}
+h1{margin:12px 0 4px;font-size:clamp(32px,4vw,52px);letter-spacing:.04em}
+header p{margin:0 0 22px}
+.next{display:inline-block;font-size:15px}
+.row,.links{display:flex;align-items:center;gap:18px}
+.links a,section a{text-decoration:underline;text-underline-offset:4px}
+.row{justify-content:space-between;margin:30px 0 14px}
+.row h2{margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fffefa;border:1px solid #e3e0d5;padding:20px 22px;border-radius:12px;color:#63726b;font-size:14px}
+.card:hover{border-color:#769084;box-shadow:0 4px 16px #23433110}
+.pill{color:#8b5935}
+h3{font-size:23px;margin:10px 0 0;color:#203c33}
+section{overflow:auto;scroll-margin-top:78px}
+section button{color:inherit;border-radius:6px;background:#eeeade;border:1px solid #dedacd;padding:7px 12px;margin:4px 0}
+section label{display:inline-block;margin:6px 0}
+input{accent-color:#284b3e;vertical-align:middle}
+input[type=checkbox]{width:19px;height:19px}
+.tiles:has(>.tile:nth-child(9):last-child){grid-template-columns:repeat(3,1fr)}
+.tiles:has(svg){grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.tile{padding:13px 6px}
+.glyph,svg text{font-family:"Apple Symbols","Segoe UI Symbol","Noto Sans Symbols 2",sans-serif}
+#toggle{display:none}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){
+aside{position:sticky;width:100%;height:auto;max-height:90dvh;padding:12px 18px}
+.brand{display:inline-block;font-size:23px;margin:0}
+.brand i{font-size:18px;vertical-align:2px}
+#toggle{display:block;float:right;background:none;color:white;border:1px solid #ffffff55;border-radius:6px;padding:3px 12px;font-size:14px}
+aside p,.bar,nav{display:none}
+.open aside p,.open .bar,.open nav{display:block}
+main{margin:0;padding:18px}
+header{padding:26px 22px 36px}
+section{padding:18px}
+h2{font-size:21px}
+#change9{font-size:32px}
+}
+@media(max-width:580px){
+header svg{width:99%;right:-12%}
+header p{font-size:14px}
+.grid{grid-template-columns:1fr;gap:10px}
+.card{padding:14px 18px}
+h3{margin:2px 0;font-size:21px}
+.row{margin-top:20px}
+}
+</style><body>
+<aside><button id="toggle" aria-expanded="false" aria-controls="nav" onclick="menu(!document.body.classList.contains('open'))">课程目录 ☰</button><a href="#" class="brand"><i>☯</i> 观易</a><p>学习进度 <span id="progress"></span></p><div class="bar"><i id="bar"></i></div><nav id="nav" onclick="if(event.target.closest('a'))menu(false)"></nav></aside>
+<main id="main"></main>
+<template id="hills"><svg aria-hidden="true" viewBox="0 0 700 300">
+<defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#8ba799"/><stop offset="1" stop-color="#eae9dc"/></linearGradient></defs>
+<circle cx="470" cy="98" r="47" fill="#c66649"/>
+<path fill="url(#mist)" d="M0 270 Q80 235 165 227 T310 164L364 142 400 156 447 133 475 145 553 102 591 119 633 94 700 69V300H0"/>
+<path fill="url(#mist)" d="M80 300L249 233 302 225 380 182 409 191 457 167 497 178 550 149 597 157 700 100V300"/>
+<path fill="#739385" d="M264 300Q321 259 392 249L468 215 504 217 590 160 611 166 669 116 700 129V300"/>
+<path fill="#456f61" d="M346 300L472 259 516 247 549 221 581 222 630 192 656 195 700 157V300"/>
+<path fill="#254d43" d="M449 300Q523 283 583 260T700 207V300"/>
+<path fill="none" stroke="#39594d" stroke-width="2" d="M301 87q8 -2 15 5q4 -10 14 -11M342 64q7 0 12 6q4 -8 11 -8M344 100q5 -1 10 4q3 -6 9 -7"/>
+</svg></template><script>
+
+const G=[['☰','乾','qián','天','父','健','三连','主动创造'],['☷','坤','kūn','地','母','顺','六断','承载包容'],['☳','震','zhèn','雷','长男','动','仰盂','启动行动'],['☴','巽','xùn','风','长女','入','下断','柔性影响'],['☵','坎','kǎn','水','中男','陷','中满','识别风险'],['☲','离','lí','火','中女','丽','中虚','明辨依附'],['☶','艮','gèn','山','少男','止','覆碗','适时停止'],['☱','兑','duì','泽','少女','说（悦）','上缺','沟通喜悦']];
+const lessons=[
+ {
+  "title": "什么是易经",
+  "sub": "变易、不易与简易",
+  "intro": "易经是一套古代认识变化、理解处境与反思行动的思想体系。周易包括卦爻辞与后世形成的易传。伏羲画卦、文王演易、孔子传易是传统叙事，不能视作已证实的历史。",
+  "parts": [
+   [
+    "易有三义",
+    "<div class=\"tiles\"><div class=\"tile\">变易<br>万物不断变化</div><div class=\"tile\">不易<br>变化中存在相对稳定的规律</div><div class=\"tile\">简易<br>以简单结构理解复杂现象</div></div><p>三义是传统易学概括，并非周易原文中的固定定义。变易提醒我们更新判断，不易提醒我们寻找稳定条件，简易提醒我们提炼关键变量。</p>"
+   ],
+   [
+    "经典精读 · 系辞下",
+    "<div class=\"quote\"><b>穷则变，变则通，通则久。</b><div class=\"py\">qióng zé biàn，biàn zé tōng，tōng zé jiǔ。</div><p>事物发展到困境时需要改变，改变有助于通达，通达才能持续。并非任何改变都必然成功。</p></div>"
+   ],
+   [
+    "易经的历史与结构",
+    "<p>传统叙事中，伏羲画八卦，周文王演易，孔子传易。这是理解易学文化的线索，并非已经证实的个人著作史。</p><p>《周易》的经包含六十四卦的卦辞、爻辞；传包含彖、象、系辞、文言、说卦、序卦、杂卦等，传统合称十翼。经与传的形成经历了不同历史阶段。</p><p>学习路径：先理解变化与阴阳，再学习太极、四象、八卦、方位、爻位，最后进入六十四卦。占筮不是入门的必要前提。</p>"
+   ],
+   [
+    "变易、不易、简易：深入理解",
+    "<p><b>变易：</b>环境、需求、人的处境不断变化。昨天有效的办法今天未必有效。</p><p><b>不易：</b>变化之中寻找相对稳定的条件。不是说一切规律永恒不变。</p><p><b>简易：</b>将复杂现象提炼为可理解的结构。</p><p>《道德经》侧重道、德、无为与处世；《易经》还提供卦象、位置、时机与变化的分析框架。可以同步学习。</p>"
+   ],
+   [
+    "乾卦六阶段：初识时位",
+    "<div class=\"tiles\"><div class=\"tile\">初九<br>潜龙勿用</div><div class=\"tile\">九二<br>见龙在田</div><div class=\"tile\">九三<br>终日乾乾</div><div class=\"tile\">九四<br>或跃在渊</div><div class=\"tile\">九五<br>飞龙在天</div><div class=\"tile\">上九<br>亢龙有悔</div></div><p>同一种进取精神，在不同阶段有不同的行动方式：积累、显现、勤勉、试探、发挥、警惕过度。</p>"
+   ],
+   [
+    "学习路线与易经的用途",
+    "<p>先建立阴阳、太极、八卦、时位的基础，再逐卦阅读。卦辞爻辞是经，十翼是传。易经既有占筮历史，也有哲学与伦理解释。</p><p>观察变化、识别稳定条件、调整行动，是本课程的主线。</p>"
+   ]
+  ],
+  "q": [
+   [
+    "易有三义是？",
+    [
+     "变易、不易、简易",
+     "阴阳、五行、八卦",
+     "天、地、人"
+    ],
+    0,
+    "三义是传统易学对变化的概括。"
+   ],
+   [
+    "穷则变强调什么？",
+    [
+     "永远坚持原方法",
+     "根据困境调整方法",
+     "变化必然成功"
+    ],
+    1,
+    "改变需要结合条件和反馈。"
+   ],
+   [
+    "周易的卦爻辞与易传是否完全同一时期形成？",
+    [
+     "是",
+     "不宜这样认定"
+    ],
+    1,
+    "经与传具有不同的形成历史。"
+   ],
+   [
+    "简易意味着？",
+    [
+     "忽略全部细节",
+     "提炼关键结构"
+    ],
+    1,
+    "简化不等于失真。"
+   ]
+  ]
+ },
+ {
+  "title": "何为阴阳",
+  "sub": "对立、互根、消长与转化",
+  "intro": "阴阳是相对的分类方式，而不是两种已被科学测量的神秘能量。同一个事物在不同参照系下可以有不同阴阳属性。",
+  "parts": [
+   [
+    "经典精读 · 系辞上",
+    "<div class=\"quote\"><b>一阴一阳之谓道。</b><div class=\"py\">yī yīn yī yáng zhī wèi dào。</div><p>阴阳相互作用、不断变化，是传统易学理解万物运行的方式。</p></div>"
+   ],
+   [
+    "阴阳五种关系",
+    "<div class=\"tiles\"><div class=\"tile\">相对<br>冷热随参照改变</div><div class=\"tile\">对立<br>动与静</div><div class=\"tile\">互根<br>彼此依存</div><div class=\"tile\">消长<br>昼夜长短变化</div><div class=\"tile\">转化<br>条件改变后状态改变</div></div>"
+   ],
+   [
+    "阴阳的来源与相对性",
+    "<p>阴阳最初与日照有关：山的向阳面与背阴面。后来扩展为昼夜、动静、寒热、内外等相对属性。</p><p>25℃相对于10℃偏阳，相对于40℃偏阴。阴阳不是固定标签，更不是善恶、高低或男女能力的排序。</p><div class=\"tiles\"><div class=\"tile\">阳：昼、动、热、外</div><div class=\"tile\">阴：夜、静、寒、内</div></div>"
+   ],
+   [
+    "经典原文拓展",
+    "<div class=\"quote\"><b>日往则月来，月往则日来，日月相推而明生焉。</b><div class=\"py\">rì wǎng zé yuè lái，yuè wǎng zé rì lái，rì yuè xiāng tuī ér míng shēng yān。</div><p>《系辞下》：日月往来交替，形成光明的变化。</p></div><div class=\"quote\"><b>万物负阴而抱阳，冲气以为和。</b><div class=\"py\">wàn wù fù yīn ér bào yáng，chōng qì yǐ wéi hé。</div><p>《道德经》第四十二章：万物包含阴阳，在相互作用中形成协调。</p></div>"
+   ],
+   [
+    "五种关系逐一精读",
+    "<p><b>相对：</b>必须先确定参照对象。<b>对立：</b>明与暗相对。</p><p><b>互根：</b>动与静相互定义。</p><p><b>消长：</b>昼夜长短随季节变化，平衡不是永远各占一半。</p><p><b>转化：</b>条件变化可以改变事物的状态，但不意味着所有坏事必然变好。</p><svg viewBox=\"0 0 600 170\"><path d=\"M20 85 Q160 -40 300 85 T580 85\" fill=\"none\" stroke=\"#b18c49\" stroke-width=\"4\"/><path d=\"M20 85 Q160 210 300 85 T580 85\" fill=\"none\" stroke=\"#527b73\" stroke-width=\"4\"/><text x=\"140\" y=\"25\">阳长</text><text x=\"140\" y=\"150\">阴消</text><text x=\"430\" y=\"25\">阴长</text><text x=\"430\" y=\"150\">阳消</text></svg>"
+   ],
+   [
+    "课后实践",
+    "<p>不要只问现在是阴还是阳，还要问相对于什么、正在向哪里变化、变化需要哪些条件。</p><p></p>"
+   ],
+   [
+    "阴阳与自然节律",
+    "<div class=\"quote\"><b>日往则月来，月往则日来，日月相推而明生焉。</b><div class=\"py\">rì wǎng zé yuè lái，yuè wǎng zé rì lái，rì yuè xiāng tuī ér míng shēng yān。</div><p>《系辞下》：日月交替。</p></div><div class=\"quote\"><b>万物负阴而抱阳，冲气以为和。</b><div class=\"py\">wàn wù fù yīn ér bào yáng，chōng qì yǐ wéi hé。</div><p>《道德经》第42章：阴阳相互作用。</p></div><p>25℃相对10℃偏阳，相对40℃偏阴。阴阳是关系，不是固定标签。</p>"
+   ]
+  ],
+  "q": [
+   [
+    "阴阳分类是否绝对？",
+    [
+     "是",
+     "否，取决于参照"
+    ],
+    1,
+    "阴阳具有相对性。"
+   ],
+   [
+    "阴阳互根指什么？",
+    [
+     "彼此依存",
+     "永远冲突",
+     "完全相同"
+    ],
+    0,
+    "差异与依存可以同时存在。"
+   ],
+   [
+    "阴阳消长可以用哪一现象说明？",
+    [
+     "山峰的名称",
+     "昼夜长短随季节改变"
+    ],
+    1,
+    "昼夜长短随季节变化，体现此消彼长。"
+   ],
+   [
+    "25℃相对于40℃？",
+    [
+     "偏阴",
+     "偏阳"
+    ],
+    0,
+    "取决于参照。"
+   ],
+   [
+    "阴阳消长意味着？",
+    [
+     "始终各占一半",
+     "动态变化"
+    ],
+    1,
+    "平衡并非固定比例。"
+   ]
+  ]
+ },
+ {
+  "title": "何为太极",
+  "sub": "无极、太极、两仪与四象",
+  "intro": "太极强调统一整体，两仪强调相对的两个方面，四象和八卦则提供更丰富的符号组合。无极与太极的联系在宋代哲学中得到系统阐释。",
+  "parts": [
+   [
+    "经典精读 · 系辞上",
+    "<div class=\"quote\"><b>易有太极，是生两仪。两仪生四象，四象生八卦。</b><div class=\"py\">yì yǒu tài jí，shì shēng liǎng yí。liǎng yí shēng sì xiàng，sì xiàng shēng bā guà。</div><p>从统一整体中认识阴阳，再由阴阳组合形成四象与八卦。</p></div><div class=\"quote\"><b>无极而太极。</b><div class=\"py\">wú jí ér tài jí。</div><p>周敦颐《太极图说》开篇。无极与太极不一定是先后产生的两个实体。</p></div>"
+   ],
+   [
+    "演化图",
+    "<div class=\"tiles\"><div class=\"tile\">◯<br>无极</div><div class=\"tile\">☯<br>太极</div><div class=\"tile\">⚊ ⚋<br>两仪</div><div class=\"tile\">⚌ ⚍ ⚎ ⚏<br>四象</div><div class=\"tile\">☰ ☱ ☲ ☳ ☴ ☵ ☶ ☷<br>八卦</div></div><p>每次在原有爻的上方增加一条阴爻或阳爻：1 → 2 → 4 → 8。常见先天四象排列：太阳（两阳）、少阴（下阳上阴）、少阳（下阴上阳）、太阴（两阴）。</p>"
+   ],
+   [
+    "四季与四象",
+    "<div class=\"tiles\"><div class=\"tile\">春 · 少阳<br>阳渐长</div><div class=\"tile\">夏 · 太阳<br>阳盛</div><div class=\"tile\">秋 · 少阴<br>阴渐长</div><div class=\"tile\">冬 · 太阴<br>阴盛</div></div>"
+   ],
+   [
+    "无极与太极的深层区别",
+    "<div class=\"quote\"><b>常德不忒，复归于无极。</b><div class=\"py\">cháng dé bù tè，fù guī yú wú jí。</div><p>《道德经》第二十八章：恒常的德性不偏离，回归无所局限的状态。</p></div><div class=\"quote\"><b>太极动而生阳，动极而静，静而生阴，静极复动。一动一静，互为其根。</b><div class=\"py\">tài jí dòng ér shēng yáng，dòng jí ér jìng，jìng ér shēng yīn，jìng jí fù dòng。yī dòng yī jìng，hù wéi qí gēn。</div><p>周敦颐《太极图说》：以动静相互依存解释阴阳。</p></div><p>无极而太极，不是无极生太极。按照朱熹等人的解释，可以从无形无界和统一秩序两个角度理解同一根本原理。不能直接等同于宇宙大爆炸或物理奇点。</p><p>太极图的圆表示整体，黑白表示差异，曲线象征动态变化，异色圆点象征阴中有阳、阳中有阴。今天常见的阴阳鱼图是后世发展的图式。</p>"
+   ],
+   [
+    "四象与筮数",
+    "<p>传统筮数中，太阳为九，少阴为八，少阳为七，太阴为六。</p>"
+   ],
+   [
+    "阴阳演化互动实验",
+    "<div id=\"evolve\" class=\"tile\"></div><button onclick=\"evo(1)\">增加阳爻</button> <button onclick=\"evo(0)\">增加阴爻</button> <button onclick=\"ev=[];drawEvo()\">重置</button>"
+   ]
+  ],
+  "q": [
+   [
+    "无极而太极出自？",
+    [
+     "周易乾卦",
+     "周敦颐太极图说"
+    ],
+    1,
+    "这是宋代哲学文本。"
+   ],
+   [
+    "下阳上阴是哪一象？",
+    [
+     "少阳",
+     "少阴"
+    ],
+    1,
+    "先天四象中为少阴。"
+   ],
+   [
+    "三条阴阳爻有多少组合？",
+    [
+     "4",
+     "8",
+     "16"
+    ],
+    1,
+    "2×2×2=8。"
+   ],
+   [
+    "太极图的圆象征？",
+    [
+     "统一整体",
+     "没有差异",
+     "地球形状"
+    ],
+    0,
+    "阴阳共同构成整体。"
+   ],
+   [
+    "春天对应？",
+    [
+     "太阳",
+     "少阴",
+     "少阳"
+    ],
+    2,
+    "阳渐长。"
+   ]
+  ]
+ },
+ {
+  "title": "何为八卦",
+  "sub": "乾坤与六子，八种自然象征",
+  "intro": "八卦是三条阴阳爻的八种组合。爻位从下往上数。取象是通过符号联系自然、人事与行为特征的传统方法。",
+  "parts": [
+   [
+    "八卦总览",
+    "<div class=\"tiles\"><div class=\"tile\"><div class=\"glyph\">☰</div><b>乾 qián</b><br>天 · 父<br>健 · 三连</div><div class=\"tile\"><div class=\"glyph\">☷</div><b>坤 kūn</b><br>地 · 母<br>顺 · 六断</div><div class=\"tile\"><div class=\"glyph\">☳</div><b>震 zhèn</b><br>雷 · 长男<br>动 · 仰盂</div><div class=\"tile\"><div class=\"glyph\">☴</div><b>巽 xùn</b><br>风 · 长女<br>入 · 下断</div><div class=\"tile\"><div class=\"glyph\">☵</div><b>坎 kǎn</b><br>水 · 中男<br>陷 · 中满</div><div class=\"tile\"><div class=\"glyph\">☲</div><b>离 lí</b><br>火 · 中女<br>丽 · 中虚</div><div class=\"tile\"><div class=\"glyph\">☶</div><b>艮 gèn</b><br>山 · 少男<br>止 · 覆碗</div><div class=\"tile\"><div class=\"glyph\">☱</div><b>兑 duì</b><br>泽 · 少女<br>说（悦） · 上缺</div></div>"
+   ],
+   [
+    "经典精读 · 说卦传",
+    "<div class=\"quote\"><b>乾，健也；坤，顺也；震，动也；巽，入也；坎，陷也；离，丽也；艮，止也；兑，说也。</b><div class=\"py\">qián jiàn yě；kūn shùn yě；zhèn dòng yě；xùn rù yě；kǎn xiàn yě；lí lì yě；gèn zhǐ yě；duì yuè yě。</div><p>乾刚健，坤柔顺，震发动，巽进入，坎险陷，离依附，艮停止，兑喜悦。</p></div>"
+   ],
+   [
+    "乾坤六子",
+    "坤的下、中、上爻分别变阳，形成震、坎、艮（三男）；乾的下、中、上爻分别变阴，形成巽、离、兑（三女）。这是传统象征关系，不是性别决定机制。"
+   ],
+   [
+    "八卦记忆口诀",
+    "乾三连，坤六断；震仰盂，艮覆碗；离中虚，坎中满；兑上缺，巽下断。"
+   ],
+   [
+    "八卦起源与经典",
+    "<div class=\"quote\"><b>仰则观象于天，俯则观法于地。</b><div class=\"py\">yǎng zé guān xiàng yú tiān，fǔ zé guān fǎ yú dì。</div><p>仰观天象，俯察大地规律。</p></div><div class=\"quote\"><b>近取诸身，远取诸物，于是始作八卦。</b><div class=\"py\">jìn qǔ zhū shēn，yuǎn qǔ zhū wù，yú shì shǐ zuò bā guà。</div><p>《系辞下》：从自身与外物取象。类似观察现象、提取特征、构建模型的过程。</p></div>"
+   ],
+   [
+    "☰ 乾卦 · 天 · 父",
+    "<div class=\"quote\"><b>天行健，君子以自强不息。</b><div class=\"py\">tiān xíng jiàn，jūn zǐ yǐ zì qiáng bù xī。</div><p>乾象天，卦德为健。</p></div><p>记忆：乾三连；基本属性：健。</p>"
+   ],
+   [
+    "☷ 坤卦 · 地 · 母",
+    "<div class=\"quote\"><b>地势坤，君子以厚德载物。</b><div class=\"py\">dì shì kūn，jūn zǐ yǐ hòu dé zài wù。</div><p>坤象地，卦德为顺。</p></div><p>记忆：坤六断；基本属性：顺。</p>"
+   ],
+   [
+    "☳ 震卦 · 雷 · 长男",
+    "<div class=\"quote\"><b>震，动也。</b><div class=\"py\">zhèn，dòng yě。</div><p>春雷发动，打破沉寂。</p></div><p>记忆：震仰盂；基本属性：动。</p>"
+   ],
+   [
+    "☴ 巽卦 · 风 · 长女",
+    "<div class=\"quote\"><b>巽，入也。</b><div class=\"py\">xùn，rù yě。</div><p>风无孔不入，巽有入的含义。</p></div><p>记忆：巽下断；基本属性：入。</p>"
+   ],
+   [
+    "☵ 坎卦 · 水 · 中男",
+    "<div class=\"quote\"><b>坎，陷也。</b><div class=\"py\">kǎn，xiàn yě。</div><p>坎象水，也有险陷之意。</p></div><p>记忆：坎中满；基本属性：陷。</p>"
+   ],
+   [
+    "☲ 离卦 · 火 · 中女",
+    "<div class=\"quote\"><b>离，丽也。</b><div class=\"py\">lí，lì yě。</div><p>火的光明需要燃料，丽指依附。</p></div><p>记忆：离中虚；基本属性：丽。</p>"
+   ],
+   [
+    "☶ 艮卦 · 山 · 少男",
+    "<div class=\"quote\"><b>时止则止，时行则行，动静不失其时，其道光明。</b><div class=\"py\">shí zhǐ zé zhǐ，shí xíng zé xíng，dòng jìng bù shī qí shí，qí dào guāng míng。</div><p>《艮卦·彖传》：适时停止，适时行动。</p></div><p>记忆：艮覆碗；基本属性：止。</p>"
+   ],
+   [
+    "☱ 兑卦 · 泽 · 少女",
+    "<div class=\"quote\"><b>兑，说也。</b><div class=\"py\">duì，yuè yě。</div><p>兑象泽，说通悦。</p></div><p>记忆：兑上缺；基本属性：说（悦）。</p>"
+   ],
+   [
+    "乾坤六子互动实验",
+    "<label>基础卦 <select id=\"parent\" onchange=\"family()\"><option value=\"0\">坤 → 三男</option><option value=\"1\">乾 → 三女</option></select></label> <label>变化爻位 <select id=\"line\" onchange=\"family()\"><option value=\"0\">下爻</option><option value=\"1\">中爻</option><option value=\"2\">上爻</option></select></label><div id=\"family\" class=\"tile\"></div>"
+   ],
+   [
+    "四组互补关系",
+    "<div class=\"quote\"><b>天地定位，山泽通气，雷风相薄，水火不相射，八卦相错。</b><div class=\"py\">tiān dì dìng wèi，shān zé tōng qì，léi fēng xiāng bó，shuǐ huǒ bù xiāng shè，bā guà xiāng cuò。</div><p>《说卦传》：八卦相互对应、交错变化。</p></div><div class=\"tiles\"><div class=\"tile\">☰ 乾 ↔ ☷ 坤</div><div class=\"tile\">☳ 震 ↔ ☴ 巽</div><div class=\"tile\">☵ 坎 ↔ ☲ 离</div><div class=\"tile\">☶ 艮 ↔ ☱ 兑</div></div>"
+   ],
+   [
+    "六十四卦组合实验",
+    "<label>上卦 <select id=\"up\" onchange=\"hex()\"><option value=\"0\">乾 · 天</option><option value=\"1\">坤 · 地</option><option value=\"2\">震 · 雷</option><option value=\"3\">巽 · 风</option><option value=\"4\">坎 · 水</option><option value=\"5\">离 · 火</option><option value=\"6\">艮 · 山</option><option value=\"7\">兑 · 泽</option></select></label> <label>下卦 <select id=\"down\" onchange=\"hex()\"><option value=\"0\">乾 · 天</option><option value=\"1\">坤 · 地</option><option value=\"2\">震 · 雷</option><option value=\"3\">巽 · 风</option><option value=\"4\">坎 · 水</option><option value=\"5\">离 · 火</option><option value=\"6\">艮 · 山</option><option value=\"7\">兑 · 泽</option></select></label><div id=\"hex\" class=\"tile\"></div><p>地天泰（坤上乾下）：天地交而万物通。天地否（乾上坤下）：天地不交而万物不通。相同的两个卦交换位置，象义便改变。</p>"
+   ]
+  ],
+  "q": [
+   [
+    "震卦的阳爻在哪？",
+    [
+     "上",
+     "中",
+     "下"
+    ],
+    2,
+    "震仰盂。"
+   ],
+   [
+    "离的属性是什么？",
+    [
+     "止",
+     "丽",
+     "陷"
+    ],
+    1,
+    "丽指依附。"
+   ],
+   [
+    "坤的中爻变阳形成？",
+    [
+     "震",
+     "坎",
+     "艮"
+    ],
+    1,
+    "坎中满。"
+   ],
+   [
+    "哪个卦象征适时停止？",
+    [
+     "乾",
+     "艮",
+     "兑"
+    ],
+    1,
+    "艮为止。"
+   ],
+   [
+    "三个阳爻组成？",
+    [
+     "乾",
+     "坤",
+     "离"
+    ],
+    0,
+    "乾三连。"
+   ],
+   [
+    "☲ 是哪个卦？",
+    [
+     "坎",
+     "兑",
+     "离"
+    ],
+    2,
+    "离中虚。"
+   ],
+   [
+    "风对应哪一卦？",
+    [
+     "震",
+     "巽",
+     "坎"
+    ],
+    1,
+    "巽为入。"
+   ],
+   [
+    "哪组阴阳爻完全相反？",
+    [
+     "震艮",
+     "坎离",
+     "乾兑"
+    ],
+    1,
+    "坎离互补。"
+   ]
+  ]
+ },
+ {
+  "title": "八卦成图",
+  "sub": "先天八卦与后天八卦",
+  "intro": "先天八卦通常用于表达阴阳对待与结构关系，后天八卦通常用于表达方位、时序与万物运行。伏羲、文王是传统归属，现存图式与后世易学发展有关。",
+  "parts": [
+   [
+    "经典精读 · 说卦传",
+    "<div class=\"quote\"><b>天地定位，山泽通气，雷风相薄，水火不相射，八卦相错。</b><div class=\"py\">tiān dì dìng wèi，shān zé tōng qì，léi fēng xiāng bó，shuǐ huǒ bù xiāng shè，bā guà xiāng cuò。</div><p>天地、山泽、雷风、水火相互对应，八卦交错变化。</p></div><div class=\"quote\"><b>帝出乎震，齐乎巽，相见乎离，致役乎坤，说言乎兑，战乎乾，劳乎坎，成言乎艮。</b><div class=\"py\">dì chū hū zhèn，qí hū xùn，xiāng jiàn hū lí，zhì yì hū kūn，yuè yán hū duì，zhàn hū qián，láo hū kǎn，chéng yán hū gèn。</div><p>传统解释以震为万物生发之始，依次经历生长、显现、成熟、收敛、休养与终始转换。</p></div>"
+   ],
+   [
+    "两种八卦图（传统南上北下）",
+    "<div class=\"tiles\"><div class=\"tile\"><b>先天八卦</b><svg viewBox=\"0 0 260 260\"><circle cx=\"130\" cy=\"130\" r=\"88\" fill=\"none\" stroke=\"#b9b29e\"/><text x=\"130\" y=\"143\" text-anchor=\"middle\" font-size=\"46\" fill=\"#29483b\">☯</text><text x=\"130\" y=\"38\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☰</text><text x=\"130\" y=\"54\" text-anchor=\"middle\" font-size=\"12\">乾</text><text x=\"195.0538238691624\" y=\"64.94617613083763\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☴</text><text x=\"195.0538238691624\" y=\"80.94617613083763\" text-anchor=\"middle\" font-size=\"12\">巽</text><text x=\"222\" y=\"130\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☵</text><text x=\"222\" y=\"146\" text-anchor=\"middle\" font-size=\"12\">坎</text><text x=\"195.0538238691624\" y=\"195.0538238691624\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☶</text><text x=\"195.0538238691624\" y=\"211.0538238691624\" text-anchor=\"middle\" font-size=\"12\">艮</text><text x=\"130\" y=\"222\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☷</text><text x=\"130\" y=\"238\" text-anchor=\"middle\" font-size=\"12\">坤</text><text x=\"64.94617613083763\" y=\"195.0538238691624\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☳</text><text x=\"64.94617613083763\" y=\"211.0538238691624\" text-anchor=\"middle\" font-size=\"12\">震</text><text x=\"38\" y=\"130.00000000000003\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☲</text><text x=\"38\" y=\"146.00000000000003\" text-anchor=\"middle\" font-size=\"12\">离</text><text x=\"64.94617613083761\" y=\"64.94617613083764\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☱</text><text x=\"64.94617613083761\" y=\"80.94617613083764\" text-anchor=\"middle\" font-size=\"12\">兑</text></svg><small>上南 · 下北 · 左东 · 右西</small></div><div class=\"tile\"><b>后天八卦</b><svg viewBox=\"0 0 260 260\"><circle cx=\"130\" cy=\"130\" r=\"88\" fill=\"none\" stroke=\"#b9b29e\"/><text x=\"130\" y=\"143\" text-anchor=\"middle\" font-size=\"46\" fill=\"#29483b\">☯</text><text x=\"130\" y=\"38\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☲</text><text x=\"130\" y=\"54\" text-anchor=\"middle\" font-size=\"12\">离</text><text x=\"195.0538238691624\" y=\"64.94617613083763\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☷</text><text x=\"195.0538238691624\" y=\"80.94617613083763\" text-anchor=\"middle\" font-size=\"12\">坤</text><text x=\"222\" y=\"130\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☱</text><text x=\"222\" y=\"146\" text-anchor=\"middle\" font-size=\"12\">兑</text><text x=\"195.0538238691624\" y=\"195.0538238691624\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☰</text><text x=\"195.0538238691624\" y=\"211.0538238691624\" text-anchor=\"middle\" font-size=\"12\">乾</text><text x=\"130\" y=\"222\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☵</text><text x=\"130\" y=\"238\" text-anchor=\"middle\" font-size=\"12\">坎</text><text x=\"64.94617613083763\" y=\"195.0538238691624\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☶</text><text x=\"64.94617613083763\" y=\"211.0538238691624\" text-anchor=\"middle\" font-size=\"12\">艮</text><text x=\"38\" y=\"130.00000000000003\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☳</text><text x=\"38\" y=\"146.00000000000003\" text-anchor=\"middle\" font-size=\"12\">震</text><text x=\"64.94617613083761\" y=\"64.94617613083764\" text-anchor=\"middle\" font-size=\"30\" fill=\"#29483b\">☴</text><text x=\"64.94617613083761\" y=\"80.94617613083764\" text-anchor=\"middle\" font-size=\"12\">巽</text></svg><small>上南 · 下北 · 左东 · 右西</small></div></div>"
+   ],
+   [
+    "方位对照",
+    "<table><tr><th>方位</th><th>先天</th><th>后天</th></tr><tr><td>南</td><td>乾</td><td>离</td></tr><tr><td>西南</td><td>巽</td><td>坤</td></tr><tr><td>西</td><td>坎</td><td>兑</td></tr><tr><td>西北</td><td>艮</td><td>乾</td></tr><tr><td>北</td><td>坤</td><td>坎</td></tr><tr><td>东北</td><td>震</td><td>艮</td></tr><tr><td>东</td><td>离</td><td>震</td></tr><tr><td>东南</td><td>兑</td><td>巽</td></tr></table>"
+   ],
+   [
+    "后天八卦与四季",
+    "震东春、巽东南春夏之交、离南夏、坤西南夏秋之交、兑西秋、乾西北秋冬之交、坎北冬、艮东北冬春之交。"
+   ],
+   [
+    "先天八卦：对待与生成",
+    "<p>先天八卦次序：乾一、兑二、离三、震四、巽五、坎六、艮七、坤八。按自下而上添加爻的规则生成。</p><p>先天图中四组对卦的每一爻均相反，乾坤、兑艮、离坎、震巽。它强调结构、对待与整体平衡。传统归于伏羲，现存图式与宋代象数学发展密切相关。</p>"
+   ],
+   [
+    "后天八卦：方位、时序与运行",
+    "<p>从东方震开始，按东、东南、南、西南、西、西北、北、东北的顺序观察四季循环。</p><p>震：春生；巽：春夏生长；离：夏季显现；坤：夏秋养成；兑：秋收喜悦；乾：秋冬转换；坎：冬藏；艮：冬春终始。</p><p>传统图以南为上，北为下，左东右西；现代地图一般北上，切勿混淆。后天图常用于传统风水、术数，但这些用途并不等于科学验证。</p><div class=\"tiles\"><div class=\"tile\">震东 · 春</div><div class=\"tile\">巽东南</div><div class=\"tile\">离南 · 夏</div><div class=\"tile\">坤西南</div><div class=\"tile\">兑西 · 秋</div><div class=\"tile\">乾西北</div><div class=\"tile\">坎北 · 冬</div><div class=\"tile\">艮东北</div></div>"
+   ],
+   [
+    "洛书九宫与先后天数",
+    "<div class=\"tiles\"><div class=\"tile\">4 巽</div><div class=\"tile\">9 离</div><div class=\"tile\">2 坤</div><div class=\"tile\">3 震</div><div class=\"tile\">5 中</div><div class=\"tile\">7 兑</div><div class=\"tile\">8 艮</div><div class=\"tile\">1 坎</div><div class=\"tile\">6 乾</div></div><p>传统南上北下。九宫各行、列、对角线之和均为15。先天数：乾一兑二离三震四巽五坎六艮七坤八；互补卦数之和为9。</p><p>后天八方：震东春分、巽东南立夏、离南夏至、坤西南立秋、兑西秋分、乾西北立冬、坎北冬至、艮东北立春。传统对应并非现代自然科学定律。</p>"
+   ]
+  ],
+  "q": [
+   [
+    "先天八卦中乾与坤是否相对？",
+    [
+     "是",
+     "否"
+    ],
+    0,
+    "天地定位，乾坤相对。"
+   ],
+   [
+    "后天八卦中震在哪个方向？",
+    [
+     "西",
+     "东",
+     "北"
+    ],
+    1,
+    "震东，象征春季生发。"
+   ],
+   [
+    "后天八卦南方是？",
+    [
+     "乾",
+     "坎",
+     "离"
+    ],
+    2,
+    "离南坎北。"
+   ],
+   [
+    "先天与后天的主要教学区别？",
+    [
+     "结构对待与时序方位",
+     "一个正确一个错误"
+    ],
+    0,
+    "两种图式有不同的传统解释重点。"
+   ],
+   [
+    "传统图上方通常是？",
+    [
+     "北",
+     "南"
+    ],
+    1,
+    "传统南上北下。"
+   ]
+  ]
+ },
+ {
+  "title": "易有三义",
+  "sub": "简易、变易、不易",
+  "intro": "从复杂现象中寻找基本结构，在变化中守住原则。三义是传统易学概括，不是《周易》经文中的直接定义。",
+  "parts": [
+   [
+    "三义的出处",
+    "<div class=\"quote\"><b>易一名而含三义，所谓易也，变易也，不易也。</b><div class=\"py\">yì yī míng ér hán sān yì，suǒ wèi yì yě，biàn yì yě，bù yì yě。</div><p>《周易正义》引《易纬·乾凿度》。</p></div><div class=\"tiles\"><div class=\"tile\">简易：抓本质</div><div class=\"tile\">变易：因时变</div><div class=\"tile\">不易：守根本</div></div>"
+   ],
+   [
+    "简易",
+    "<div class=\"quote\"><b>乾以易知，坤以简能。易则易知，简则易从。易知则有亲，易从则有功；有亲则可久，有功则可大。</b><div class=\"py\">qián yǐ yì zhī，kūn yǐ jiǎn néng。yì zé yì zhī，jiǎn zé yì cóng。yì zhī zé yǒu qīn，yì cóng zé yǒu gōng；yǒu qīn zé kě jiǔ，yǒu gōng zé kě dà。</div><p>《系辞上》：易知易从有利于合作与长久成就。</p></div><p>阴阳两种符号组合为四象、八卦、六十四卦。简单的表达可以承载复杂的结构。</p>"
+   ],
+   [
+    "变易",
+    "<div class=\"quote\"><b>穷则变，变则通，通则久。</b><div class=\"py\">qióng zé biàn，biàn zé tōng，tōng zé jiǔ。</div><p>穷是达到困境或极限，改变方法有助于打开新的空间。</p></div><div class=\"quote\"><b>变动不居，周流六虚，上下无常，刚柔相易，不可为典要，唯变所适。</b><div class=\"py\">biàn dòng bù jū，zhōu liú liù xū，shàng xià wú cháng，gāng róu xiāng yì，bù kě wéi diǎn yào，wéi biàn suǒ shì。</div><p>《系辞下》：变化流行于六个爻位，不能拘泥于固定方式。</p></div>"
+   ],
+   [
+    "不易",
+    "<div class=\"quote\"><b>一阴一阳之谓道。生生之谓易。</b><div class=\"py\">yī yīn yī yáng zhī wèi dào。shēng shēng zhī wèi yì。</div><p>《系辞上》：阴阳交替、生生不息。</p></div><p>不易不是固执。四季虽有寒暑之变，春夏秋冬的次序却相对稳定。</p>"
+   ],
+   [
+    "三义决策实验",
+    "<div class=\"tiles\"><div class=\"tile\">简易：明确问题</div><div class=\"tile\">不易：明确原则</div><div class=\"tile\">变易：调整方法</div><div class=\"tile\">观察结果并复盘</div></div><div class=\"quote\"><b>为学日益，为道日损。损之又损，以至于无为。</b><div class=\"py\">wéi xué rì yì，wéi dào rì sǔn。sǔn zhī yòu sǔn，yǐ zhì yú wú wéi。</div><p>《道德经》第48章：学习增加知识，修道减少不必要的执着。</p></div>"
+   ]
+  ],
+  "q": [
+   [
+    "三义是什么？",
+    [
+     "简易、变易、不易",
+     "天地人",
+     "五行"
+    ],
+    0,
+    "三义是传统易学概括。"
+   ],
+   [
+    "简易意味着？",
+    [
+     "忽略证据",
+     "抓住本质",
+     "拒绝复杂"
+    ],
+    1,
+    "简单表达仍需要严谨分析。"
+   ],
+   [
+    "穷则变的穷？",
+    [
+     "贫穷",
+     "达到极限",
+     "富裕"
+    ],
+    1,
+    "指困境。"
+   ],
+   [
+    "不易意味着？",
+    [
+     "方法永不变",
+     "守住原则",
+     "不学习"
+    ],
+    1,
+    "原则与方法不同。"
+   ],
+   [
+    "“刚柔相易”体现了哪一义？",
+    [
+     "变易",
+     "不易",
+     "简易"
+    ],
+    0,
+    "阴阳爻相互转变，体现变易。"
+   ],
+   [
+    "四季更替中，什么体现了不易？",
+    [
+     "每天的气温",
+     "四季的次序",
+     "每次降雨的时长"
+    ],
+    1,
+    "四季的次序相对稳定。"
+   ]
+  ]
+ },
+ {
+  "title": "善易不卜",
+  "sub": "命运与人的主动性",
+  "intro": "占筮是周易历史的一部分，但学习易经不必依赖占卜。",
+  "parts": [
+   [
+    "占、卜、筮",
+    "<p>卜：传统龟甲兽骨占卜；筮：蓍草等取数方法；占：解释所得结果。后世还有铜钱等方法。随机卦象预测个人未来缺乏可靠科学证据。</p><div class=\"quote\"><b>易有圣人之道四焉：以言者尚其辞，以动者尚其变，以制器者尚其象，以卜筮者尚其占。</b><div class=\"py\">yì yǒu shèng rén zhī dào sì yān：yǐ yán zhě shàng qí cí，yǐ dòng zhě shàng qí biàn，yǐ zhì qì zhě shàng qí xiàng，yǐ bǔ shì zhě shàng qí zhān。</div><p>《系辞上》：辞、变、象、占是四种用途。</p></div>"
+   ],
+   [
+    "善易者不卜",
+    "<div class=\"quote\"><b>善为《诗》者不说，善为《易》者不占，善为《礼》者不相，其心同也。</b><div class=\"py\">shàn wéi shī zhě bù shuō，shàn wéi yì zhě bù zhān，shàn wéi lǐ zhě bù xiàng，qí xīn tóng yě。</div><p>《荀子·大略》：熟悉其道者不必拘泥于外在形式。</p></div><div class=\"tiles\"><div class=\"tile\">问结果</div><div class=\"tile\">察规律</div><div class=\"tile\">善行动</div></div><p>农夫观察季节、天气和土壤，而非只问收成吉凶。</p>"
+   ],
+   [
+    "吉凶悔吝无咎",
+    "<div class=\"quote\"><b>吉凶者，言乎其失得也；悔吝者，言乎其小疵也；无咎者，善补过也。</b><div class=\"py\">jí xiōng zhě，yán hū qí shī dé yě；huǐ lìn zhě，yán hū qí xiǎo cī yě；wú jiù zhě，shàn bǔ guò yě。</div><p>《系辞上》：得失、瑕疵与补过。</p></div><p>塞翁失马：失马、得马、儿子受伤、免于征战。不要过早断定结果，但也不能认为坏事必然变好。</p>"
+   ],
+   [
+    "命、运与主动性",
+    "<div class=\"tiles\"><div class=\"tile\">命：初始条件</div><div class=\"tile\">运：外部变化</div><div class=\"tile\">人：选择行动</div></div><div class=\"quote\"><b>夭寿不贰，修身以俟之，所以立命也。</b><div class=\"py\">yāo shòu bù èr，xiū shēn yǐ sì zhī，suǒ yǐ lì mìng yě。</div><p>《孟子·尽心上》：不因寿夭改变修身原则。</p></div><p>知命不是认命。船的条件、天气和船长的判断共同影响航程。</p>"
+   ],
+   [
+    "经典精读 · 道德经",
+    "<div class=\"quote\"><b>为之于未有，治之于未乱。</b><div class=\"py\">wéi zhī yú wèi yǒu，zhì zhī yú wèi luàn。</div><p>《道德经》第64章：在问题发生前采取行动。</p></div>"
+   ]
+  ],
+  "q": [
+   [
+    "筮传统上使用？",
+    [
+     "蓍草",
+     "温度计",
+     "电脑"
+    ],
+    0,
+    "蓍草是传统筮法材料。"
+   ],
+   [
+    "辞变象占出自？",
+    [
+     "系辞传",
+     "论语",
+     "庄子"
+    ],
+    0,
+    "系辞上。"
+   ],
+   [
+    "善易不卜强调？",
+    [
+     "依赖预测",
+     "理解规律与行动",
+     "拒绝思考"
+    ],
+    1,
+    "主动判断。"
+   ],
+   [
+    "无咎意味着？",
+    [
+     "善补过",
+     "必然成功",
+     "没有风险"
+    ],
+    0,
+    "补救过失。"
+   ],
+   [
+    "知命是？",
+    [
+     "放弃行动",
+     "理解条件并行动",
+     "预测一切"
+    ],
+    1,
+    "区分可控与不可控。"
+   ],
+   [
+    "“为之于未有”强调什么？",
+    [
+     "事先准备",
+     "等待结果",
+     "只凭卦象"
+    ],
+    0,
+    "在问题发生前采取行动。"
+   ]
+  ]
+ },
+ {
+  "title": "卦有何用",
+  "sub": "经卦、重卦与六爻",
+  "intro": "卦象是古代取象与表达变化的符号体系，不等于现代科学模型。",
+  "parts": [
+   [
+    "取象",
+    "<div class=\"quote\"><b>近取诸身，远取诸物，于是始作八卦，以通神明之德，以类万物之情。</b><div class=\"py\">jìn qǔ zhū shēn，yuǎn qǔ zhū wù，yú shì shǐ zuò bā guà，yǐ tōng shén míng zhī dé，yǐ lèi wàn wù zhī qíng。</div><p>《系辞下》：从自身与外物观察、归类。</p></div><p>卦可以类比对情境拍摄快照，提取重要关系，但不是科学意义上的预测模型。</p>"
+   ],
+   [
+    "经卦与重卦",
+    "<div class=\"tiles\"><div class=\"tile\">两种爻：⚊ ⚋</div><div class=\"tile\">三爻：2³＝8</div><div class=\"tile\">六爻：2⁶＝64</div></div><div class=\"quote\"><b>八卦成列，象在其中矣；因而重之，爻在其中矣；刚柔相推，变在其中矣。</b><div class=\"py\">bā guà chéng liè，xiàng zài qí zhōng yǐ；yīn ér chóng zhī，yáo zài qí zhōng yǐ；gāng róu xiāng tuī，biàn zài qí zhōng yǐ。</div><p>《系辞下》：重叠八卦形成六爻，刚柔相推产生变化。</p></div>"
+   ],
+   [
+    "上下卦互动实验",
+    "<label>上卦 <select id=\"up\" onchange=\"hex()\"><option value=\"0\">乾</option><option value=\"1\">坤</option><option value=\"2\">震</option><option value=\"3\">巽</option><option value=\"4\">坎</option><option value=\"5\">离</option><option value=\"6\">艮</option><option value=\"7\">兑</option></select></label> <label>下卦 <select id=\"down\" onchange=\"hex()\"><option value=\"0\">乾</option><option value=\"1\">坤</option><option value=\"2\">震</option><option value=\"3\">巽</option><option value=\"4\">坎</option><option value=\"5\">离</option><option value=\"6\">艮</option><option value=\"7\">兑</option></select></label><div id=\"hex\" class=\"tile\"></div><p>地天泰：上坤下乾，天地交；天地否：上乾下坤，上下不交。</p>"
+   ],
+   [
+    "六个爻位",
+    "<div class=\"tiles\"><div class=\"tile\">上九／上六：第六</div><div class=\"tile\">九五／六五：第五</div><div class=\"tile\">九四／六四：第四</div><div class=\"tile\">九三／六三：第三</div><div class=\"tile\">九二／六二：第二</div><div class=\"tile\">初九／初六：第一</div></div><p>从下往上读。九代表阳，六代表阴。二、五为中；奇数位为阳位，偶数位为阴位；初四、二五、三上对应。中正不保证吉。</p><p>既济水火相重，六爻当位；未济火水相重，六爻不当位。两者都需要结合具体情境理解。</p>"
+   ],
+   [
+    "读卦的结构",
+    "<p>卦画、卦名、卦辞、爻辞、彖传、大象、小象。乾卦用九、坤卦用六是特殊辞文，不是第七爻。</p><div class=\"quote\"><b>物不可穷也，故受之以未济终焉。</b><div class=\"py\">wù bù kě qióng yě，gù shòu zhī yǐ wèi jì zhōng yān。</div><p>《序卦》：事物发展没有绝对终点。</p></div>"
+   ]
+  ],
+  "q": [
+   [
+    "经卦几爻？",
+    [
+     "2",
+     "3",
+     "6"
+    ],
+    1,
+    "三爻。"
+   ],
+   [
+    "重卦有多少？",
+    [
+     "8",
+     "32",
+     "64"
+    ],
+    2,
+    "8×8。"
+   ],
+   [
+    "爻从哪里读？",
+    [
+     "下往上",
+     "上往下",
+     "随机"
+    ],
+    0,
+    "初爻在底部。"
+   ],
+   [
+    "泰卦？",
+    [
+     "上乾下坤",
+     "上坤下乾",
+     "上离下坎"
+    ],
+    1,
+    "地天泰。"
+   ],
+   [
+    "中位？",
+    [
+     "二五",
+     "初上",
+     "三四"
+    ],
+    0,
+    "上下经卦中间。"
+   ],
+   [
+    "初爻与哪爻对应？",
+    [
+     "二",
+     "四",
+     "六"
+    ],
+    1,
+    "初四对应。"
+   ],
+   [
+    "最后一卦？",
+    [
+     "乾",
+     "既济",
+     "未济"
+    ],
+    2,
+    "未济。"
+   ]
+  ]
+ },
+ {
+  "title": "解读乾卦",
+  "sub": "六龙与时位",
+  "intro": "乾卦讲的不仅是自强不息，更是如何在不同时间、位置恰当地使用力量。",
+  "parts": [
+   [
+    "乾卦全文",
+    "<div class=\"tiles\"><div class=\"tile\"><div class=\"glyph\">䷀</div>乾为天</div><div class=\"tile\">上乾 ☰</div><div class=\"tile\">下乾 ☰</div></div><div class=\"quote\"><b>乾：元，亨，利，贞。</b><div class=\"py\">qián：yuán，hēng，lì，zhēn。</div><p>传统义理解释为创始、亨通、适宜、正固。</p></div><div class=\"quote\"><b>初九：潜龙勿用。</b><div class=\"py\">qián lóng wù yòng。</div><p>龙尚潜藏，不宜贸然施展力量。</p></div><div class=\"quote\"><b>九二：见龙在田，利见大人。</b><div class=\"py\">xiàn lóng zài tián，lì jiàn dà rén。</div><p>龙出现在田野，适宜遇见有德有才的人。</p></div><div class=\"quote\"><b>九三：君子终日乾乾，夕惕若厉，无咎。</b><div class=\"py\">jūn zǐ zhōng rì qián qián，xī tì ruò lì，wú jiù。</div><p>勤勉自强，保持警惕，可以避免过失。</p></div><div class=\"quote\"><b>九四：或跃在渊，无咎。</b><div class=\"py\">huò yuè zài yuān，wú jiù。</div><p>审慎进退，选择时机。</p></div><div class=\"quote\"><b>九五：飞龙在天，利见大人。</b><div class=\"py\">fēi lóng zài tiān，lì jiàn dà rén。</div><p>充分发挥能力，适宜与有德有才者相遇。</p></div><div class=\"quote\"><b>上九：亢龙有悔。</b><div class=\"py\">kàng lóng yǒu huǐ。</div><p>超过适宜限度将产生悔恨。</p></div><div class=\"quote\"><b>用九：见群龙无首，吉。</b><div class=\"py\">yòng jiǔ：xiàn qún lóng wú shǒu，jí。</div><p>群龙不争为首，吉。</p></div>"
+   ],
+   [
+    "元亨利贞",
+    "<div class=\"tiles\"><div class=\"tile\">元 · 春 · 创始</div><div class=\"tile\">亨 · 夏 · 发展</div><div class=\"tile\">利 · 秋 · 收获</div><div class=\"tile\">贞 · 冬 · 守正</div></div><div class=\"quote\"><b>元者，善之长也；亨者，嘉之会也；利者，义之和也；贞者，事之干也。</b><div class=\"py\">yuán zhě，shàn zhī zhǎng yě；hēng zhě，jiā zhī huì yě；lì zhě，yì zhī hé yě；zhēn zhě，shì zhī gàn yě。</div><p>《文言传》：众善之首、美好汇聚、合乎义理、事业根本。</p></div><p>贞在早期经文也有占问等含义。</p>"
+   ],
+   [
+    "初九 · 潜龙勿用。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b49b76\"/></svg><div class=\"quote\"><b>潜龙勿用。</b><div class=\"py\">qián lóng wù yòng。</div><p>龙尚潜藏，不宜贸然施展力量。</p></div><p>《小象传》：潜龙勿用，阳在下也。</p>"
+   ],
+   [
+    "九二 · 见龙在田，利见大人。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b49b76\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/></svg><div class=\"quote\"><b>见龙在田，利见大人。</b><div class=\"py\">xiàn lóng zài tián，lì jiàn dà rén。</div><p>龙出现在田野，适宜遇见有德有才的人。</p></div><p>《小象传》：见龙在田，德施普也。</p>"
+   ],
+   [
+    "九三 · 君子终日乾乾，夕惕若厉，无咎。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b49b76\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/></svg><div class=\"quote\"><b>君子终日乾乾，夕惕若厉，无咎。</b><div class=\"py\">jūn zǐ zhōng rì qián qián，xī tì ruò lì，wú jiù。</div><p>勤勉自强，保持警惕，可以避免过失。</p></div><p>《小象传》：终日乾乾，反复道也。</p>"
+   ],
+   [
+    "九四 · 或跃在渊，无咎。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b49b76\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/></svg><div class=\"quote\"><b>或跃在渊，无咎。</b><div class=\"py\">huò yuè zài yuān，wú jiù。</div><p>审慎进退，选择时机。</p></div><p>《小象传》：或跃在渊，进无咎也。</p>"
+   ],
+   [
+    "九五 · 飞龙在天，利见大人。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b49b76\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/></svg><div class=\"quote\"><b>飞龙在天，利见大人。</b><div class=\"py\">fēi lóng zài tiān，lì jiàn dà rén。</div><p>充分发挥能力，适宜与有德有才者相遇。</p></div><p>《小象传》：飞龙在天，大人造也。</p>"
+   ],
+   [
+    "上九 · 亢龙有悔。",
+    "<svg viewBox=\"0 0 100 145\" width=\"85\"><rect x=\"8\" y=\"5\" width=\"84\" height=\"13\" fill=\"#b49b76\"/><rect x=\"8\" y=\"29\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"53\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"77\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"101\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/><rect x=\"8\" y=\"125\" width=\"84\" height=\"13\" fill=\"#b8b8b8\"/></svg><div class=\"quote\"><b>亢龙有悔。</b><div class=\"py\">kàng lóng yǒu huǐ。</div><p>超过适宜限度将产生悔恨。</p></div><p>《小象传》：亢龙有悔，盈不可久也。</p>"
+   ],
+   [
+    "用九",
+    "<div class=\"quote\"><b>见群龙无首，吉。</b><div class=\"py\">xiàn qún lóng wú shǒu，jí。</div><p>不执着于争先或某一种固定行为。</p></div><div class=\"quote\"><b>用九，天德不可为首也。</b><div class=\"py\">yòng jiǔ，tiān dé bù kě wéi shǒu yě。</div><p>刚健不应表现为永远独占首位。</p></div><div class=\"tiles\"><div class=\"tile\">潜</div><div class=\"tile\">现</div><div class=\"tile\">惕</div><div class=\"tile\">跃</div><div class=\"tile\">飞</div><div class=\"tile\">亢</div></div><button onclick=\"document.getElementById('change9').textContent='䷁ 坤：六爻皆阴'\">六爻全部变化</button><div id=\"change9\" class=\"glyph\">䷀ 乾</div><p>传统筮法中六阳爻皆变时使用用九。哲学上可理解为因时而变。</p>"
+   ],
+   [
+    "彖传与大象",
+    "<div class=\"quote\"><b>天行健，君子以自强不息。</b><div class=\"py\">tiān xíng jiàn，jūn zǐ yǐ zì qiáng bù xī。</div><p>天道运行刚健，君子不断完善自身。</p></div><div class=\"quote\"><b>大明终始，六位时成，时乘六龙以御天。</b><div class=\"py\">dà míng zhōng shǐ，liù wèi shí chéng，shí chéng liù lóng yǐ yù tiān。</div><p>明察始终，因时驾驭六龙。</p></div><div class=\"quote\"><b>乾道变化，各正性命，保合太和，乃利贞。</b><div class=\"py\">qián dào biàn huà，gè zhèng xìng mìng，bǎo hé tài hé，nǎi lì zhēn。</div><p>万物各成其性，保持整体和谐。</p></div>"
+   ]
+  ],
+  "q": [
+   [
+    "乾卦由？",
+    [
+     "上乾下坤",
+     "上乾下乾",
+     "上坤下乾"
+    ],
+    1,
+    "六爻皆阳。"
+   ],
+   [
+    "卦辞？",
+    [
+     "元亨利贞",
+     "天行健",
+     "潜龙勿用"
+    ],
+    0,
+    "元亨利贞。"
+   ],
+   [
+    "贞强调？",
+    [
+     "盲目坚持",
+     "更多利益",
+     "守正"
+    ],
+    2,
+    "守住原则。"
+   ],
+   [
+    "潜龙？",
+    [
+     "什么不做",
+     "积累准备",
+     "永不表现"
+    ],
+    1,
+    "等待适宜条件。"
+   ],
+   [
+    "见龙的见？",
+    [
+     "xiàn",
+     "jiàn",
+     "qǐ"
+    ],
+    0,
+    "通现。"
+   ],
+   [
+    "九三强调？",
+    [
+     "不进步",
+     "安于现状",
+     "勤勉警惕"
+    ],
+    2,
+    "无咎。"
+   ],
+   [
+    "九四关键字？",
+    [
+     "或",
+     "渊",
+     "在"
+    ],
+    0,
+    "审慎选择。"
+   ],
+   [
+    "九五？",
+    [
+     "最高爻",
+     "中正",
+     "永远吉"
+    ],
+    1,
+    "得中得正。"
+   ],
+   [
+    "亢龙？",
+    [
+     "拒绝成功",
+     "拒绝合作",
+     "避免过度"
+    ],
+    2,
+    "盈不可久。"
+   ],
+   [
+    "用九？",
+    [
+     "因时调整",
+     "永远不变",
+     "永远争先"
+    ],
+    0,
+    "不执一法。"
+   ],
+   [
+    "乾全变？",
+    [
+     "泰",
+     "坤",
+     "否"
+    ],
+    1,
+    "六阴为坤。"
+   ],
+   [
+    "“盈不可久也”解释哪一爻？",
+    [
+     "初九",
+     "九三",
+     "上九"
+    ],
+    2,
+    "《小象传》以盈不可久解释亢龙有悔。"
+   ]
+  ]
+ }
+];
+let ev=[];function evo(v){if(ev.length<3)ev.push(v);drawEvo()}function drawEvo(){let e=document.getElementById('evolve');if(!e)return;let n=ev.reduce((a,b)=>a*2+b,0);e.innerHTML='<div class="glyph">'+(ev.length===0?'☯':ev.length===1?(n?'⚊':'⚋'):ev.length===2?['⚏','⚎','⚍','⚌'][n]:['☷','☶','☵','☴','☳','☲','☱','☰'][n])+'</div>'+(['太极','两仪','四象','八卦'][ev.length])+' · '+(ev.length===2?['太阴','少阳','少阴','太阳'][n]:ev.length===3?['坤','艮','坎','巽','震','离','兑','乾'][n]:'')}
+function family(){let e=document.getElementById('family');if(!e)return;let p=+document.getElementById('parent').value,l=+document.getElementById('line').value,g=G[(p?[3,5,7]:[2,4,6])[l]];e.innerHTML='<div class="glyph">'+G[p?0:1][0]+' → '+g[0]+'</div>'+g[1]+' · '+g[4]}
+const hn=[['乾','否','无妄','姤','讼','同人','遁','履'],['泰','坤','复','升','师','明夷','谦','临'],['大壮','豫','震','恒','解','丰','小过','归妹'],['小畜','观','益','巽','涣','家人','渐','中孚'],['需','比','屯','井','坎','既济','蹇','节'],['大有','晋','噬嗑','鼎','未济','离','旅','睽'],['大畜','剥','颐','蛊','蒙','贲','艮','损'],['夬','萃','随','大过','困','革','咸','兑']];function hex(){let e=document.getElementById('hex');if(!e)return;let u=+document.getElementById('up').value,d=+document.getElementById('down').value;e.innerHTML='<div class="glyph">'+G[u][0]+'<br>'+G[d][0]+'</div>'+G[u][3]+G[d][3]+hn[u][d]+'卦'}
+let state={};try{state=JSON.parse(localStorage.getItem('guanyi.public.v1')||'{}')}catch(e){}let current=0;function save(){try{localStorage.setItem('guanyi.public.v1',JSON.stringify(state));document.getElementById('saved').textContent='已自动保存'}catch(e){document.getElementById('saved').textContent='浏览器禁止本地保存，请复制笔记备份'}}function data(i){return state[i]??(state[i]={video:false,read:false,answers:{},note:lessons[i].note||''})}const el=id=>document.getElementById(id),pad=i=>String(i+1).padStart(2,'0'),done=i=>data(i).read&&data(i).video
+function menu(open){document.body.classList.toggle('open',open);el('toggle').setAttribute('aria-expanded',open)}
+function sidebar(){
+ const n=lessons.filter((l,i)=>done(i)).length
+ el('progress').textContent=n+' / '+lessons.length+' 讲'
+ el('bar').style.width=n/lessons.length*100+'%'
+ el('nav').innerHTML='<a href="#" class="'+(current<0?'active':'')+'">学习首页</a><h4>基础篇</h4>'+lessons.map((l,i)=>'<a class="'+(current===i?'active':'')+'" href="#lesson-'+(i+1)+'"><span>'+(done(i)?'✓':pad(i))+'</span>'+l.title+'</a>').join('')
+}
+function route(){
+ const [,no,part]=location.hash.match(/^#lesson-([1-9]\d*)(?:\/(quiz|notes))?$/)||[]
+ menu(false)
+ if(lessons[no-1]){
+  show(no-1)
+  document.title=lessons[current].title+' · 观易'
+  if(part)el(part==='quiz'?'test':'notes').scrollIntoView()
+  return
+ }
+ current=-1;sidebar();document.title='观易 · 易经学习书院'
+ const next=lessons.findIndex((_,i)=>!done(i))
+ el('main').innerHTML=`<header>${el('hills').innerHTML}<div class="pill">观易书院　/　基础篇</div><h1>易经入门九讲</h1><p>从阴阳、八卦到乾卦六爻</p><a class="next" href="#lesson-${next<0?1:next+1}">${next<0?'重新温习':next===0&&!data(0).read&&!data(0).video&&!Object.keys(data(0).answers).length?'开始学习':'继续学习'}　→</a></header>
+ <div class="row"><h2>课程目录</h2><small>9 讲 · 58 道测验题</small></div>
+ <div class="grid">${lessons.map((l,i)=>`<a class="card" href="#lesson-${i+1}"><div class="pill">第 ${pad(i)} 讲 <span>${done(i)?'已完成':data(i).read||data(i).video||Object.keys(data(i).answers).length?'学习中':'↗'}</span></div><h3>${l.title}</h3>${l.sub}</a>`).join('')}</div><p><small>勾选视频和讲义后计入完成进度。笔记与进度仅保存在此浏览器。</small></p>`
+ window.scrollTo(0,0)
+}
+
+function show(i){menu(false);ev=[];current=i;let l=lessons[i],d=data(i);sidebar();document.getElementById('main').innerHTML=`<div class="pill"><a href="#">学习首页</a>　/　基础篇　/　第 ${i+1} 讲</div><h1>${l.title}</h1><p>${l.sub}</p><div class="links"><a href="#lesson-${i+1}/quiz">课堂测验 ↓</a><a href="#lesson-${i+1}/notes">随手记 ↓</a></div><section><h2>本讲导读</h2><small>${i>=5?"本讲依据历史资料整理，非逐字全文。":""}</small><p>${l.intro}</p><a target="_blank" rel="noopener" href="https://search.bilibili.com/all?keyword=${encodeURIComponent('曾仕强 易经的奥秘 第'+['一','二','三','四','五','六','七','八','九'][i]+'集')}">▶ 曾仕强《易经的奥秘》配套视频（B站搜索）</a><p><label><input type="checkbox" ${d.video?'checked':''} onchange="data(current).video=this.checked;save();sidebar()"> 已看完曾仕强课程</label></p></section>${l.parts.map(p=>`<section><h2>${p[0]}</h2><div>${p[1]}</div></section>`).join('')}<section id="test"><h2>课堂测验</h2><div id="quiz"></div><button onclick="data(current).answers={};save();quiz()">重新答题</button></section><section id="notes"><h2>我的感悟 · 随手记</h2><p>记录本讲的要点与疑问。</p><textarea id="note" placeholder="今天我想到……" oninput="data(current).note=this.value;save()"></textarea><small id="saved">笔记与进度仅保存在此浏览器，不跨设备同步。</small><p><button onclick="exportNotes()">导出全部笔记与进度</button></p></section><section><label><input type="checkbox" ${d.read?'checked':''} onchange="data(current).read=this.checked;save();sidebar()"> 已完成本讲讲义学习</label><p>${i<lessons.length-1?`<button class="next" onclick="location.hash='lesson-${i+2}'">下一讲 →</button>`:'<a href="#">返回学习首页 →</a>'}</p></section>`;document.getElementById('note').value=d.note;quiz();drawEvo();family();hex();window.scrollTo(0,0)}function quiz(){let l=lessons[current],a=data(current).answers;document.getElementById('quiz').innerHTML=`<p>得分：${l.q.filter((q,i)=>a[i]===q[2]).length} / ${l.q.length}　已答 ${Object.keys(a).length} 题</p>`+l.q.map((q,i)=>`<div><b>${i+1}. ${q[0]}</b>${q[1].map((o,j)=>`<button class="opt ${a[i]===undefined?'':j===q[2]?'correct':a[i]===j?'wrong':''}" onclick="data(current).answers[${i}]=${j};save();quiz()">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}${a[i]!==undefined?`<p>${a[i]===q[2]?'✓ 正确':'再想一想'} · ${q[3]}</p>`:''}</div>`).join('')}function exportNotes(){let s=lessons.map((l,i)=>`第${i+1}讲 ${l.title}\n视频：${data(i).video?'已看':'未看'}；讲义：${data(i).read?'已完成':'未完成'}\n${data(i).note}`).join('\n\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/plain;charset=utf-8'}));a.download='观易学习笔记.txt';a.click();URL.revokeObjectURL(a.href)}window.onhashchange=route;route();
+
+</script></body></html>
